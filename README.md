@@ -2,7 +2,7 @@
 # Student Performance Analysis Using Python
 
 ## Project Overview
-This project analyses student marks in Python, Java and SQL using Python libraries. It calculates total marks, average marks and identifies the top-performing student.
+This project analyses student academic performance using Python and its data science libraries. It reads student marks from a CSV dataset, calculates total and average marks, identifies the top-performing student, computes subject-wise averages, visualises the results using a bar chart, and exports the analysed data to a CSV file.
 
 ## Technologies Used
 - Python 3.13
